@@ -1,7 +1,7 @@
 {
   "name": "pebblehost-mcp",
   "version": "1.0.0",
-  "description": "MCP Server for Pebblehost Minecraft servers via Pterodactyl API",
+  "description": "MCP server for managing Pebblehost Minecraft servers via Claude",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
