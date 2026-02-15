@@ -23,11 +23,13 @@ A Model Context Protocol (MCP) server for managing Pebblehost Minecraft servers 
 
 ## 🚀 Quick Start
 
-```bash
-# Install via npm
-npm install -g pebblehost-mcp
+> **TODO:** Package not yet published to npm. For now, install from source (see Installation below).
 
-# Or clone and build from source
+```bash
+# TODO: Will be available via npm after publishing
+# npm install -g pebblehost-mcp
+
+# For now, install from source
 git clone https://github.com/bop-del/pebblehost-mcp.git
 cd pebblehost-mcp
 npm install
