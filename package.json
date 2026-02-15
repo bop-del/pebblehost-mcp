@@ -1,0 +1,44 @@
+{
+  "name": "pebblehost-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for Pebblehost Minecraft servers via Pterodactyl API",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "pebblehost-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": [
+    "mcp",
+    "minecraft",
+    "pebblehost",
+    "pterodactyl",
+    "claude",
+    "model-context-protocol"
+  ],
+  "author": "Boris Diebold",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bop-del/pebblehost-mcp.git"
+  },
+  "homepage": "https://github.com/bop-del/pebblehost-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/bop-del/pebblehost-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "tsx": "^4.0.0"
+  }
+}
